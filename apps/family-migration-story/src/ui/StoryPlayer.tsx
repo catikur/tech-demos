@@ -363,7 +363,7 @@ export function StoryPlayer({ result, onNext }: { tree: FamilyTree; result: Pipe
                 if (idx === scenes.length - 1 && line >= scene.say.length - 1) {
                   setIdx(0);
                   setLine(-1);
-                }
+                } else if (line === 0) setLine(-1);
                 setPlaying(true);
               }
             }}
