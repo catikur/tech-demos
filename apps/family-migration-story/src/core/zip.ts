@@ -24,7 +24,7 @@ const DOS_TIME = (12 << 11) | (0 << 5) | 0;
 const DOS_DATE = ((2026 - 1980) << 9) | (11 << 5) | 27;
 
 /** Minimal uncompressed (STORE) zip with UTF-8 file names. */
-export function createZip(entries: ZipEntry[]): Uint8Array {
+export function createZip(entries: ZipEntry[]): Uint8Array<ArrayBuffer> {
   const enc = new TextEncoder();
   const locals: Uint8Array[] = [];
   const centrals: Uint8Array[] = [];
