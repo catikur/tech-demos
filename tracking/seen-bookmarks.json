@@ -148,6 +148,18 @@
       "slug": "openbb-lite",
       "folder": "Trade",
       "stars": 73393
+    },
+    {
+      "id": "2118511772327915647-quant-dojo",
+      "title": "Quant Dojo (Socratic quant tutor, freqtrade-style backtester, Drex quick check)",
+      "url": "https://x.com/51bodila/status/2118511772327915647",
+      "github": "https://github.com/janestreet/agent_skills",
+      "date": "2026-11-11",
+      "source": "daily-x-tech-scout",
+      "slug": "quant-dojo",
+      "status": "moved",
+      "movedTo": "https://github.com/catikur/ta-lab/pull/106",
+      "note": "Moved into TA Lab. tech-demos PR #26 closed unmerged."
     }
   ]
 }
