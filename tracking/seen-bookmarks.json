@@ -3,7 +3,7 @@
   "skipped": [
     {
       "id": "2098941338297458746-hyperframes",
-      "title": "HyperFrames (HeyGen HTML → video)",
+      "title": "HyperFrames (HeyGen HTML \u2192 video)",
       "url": "https://x.com/shanyanggm/status/2098941338297458746",
       "github": "https://github.com/heygen-com/hyperframes",
       "date": "2026-09-14",
@@ -23,7 +23,7 @@
     },
     {
       "id": "2098941338297458746-agent-skills",
-      "title": "agent-skills (Addy Osmani) — production skills for coding agents",
+      "title": "agent-skills (Addy Osmani) \u2014 production skills for coding agents",
       "url": "https://x.com/shanyanggm/status/2098941338297458746",
       "github": "https://github.com/addyosmani/agent-skills",
       "date": "2026-09-16",
@@ -33,7 +33,7 @@
     },
     {
       "id": "2098941338297458746-librechat",
-      "title": "LibreChat — multi-model open-source ChatGPT clone",
+      "title": "LibreChat \u2014 multi-model open-source ChatGPT clone",
       "url": "https://x.com/shanyanggm/status/2098941338297458746",
       "github": "https://github.com/danny-avila/LibreChat",
       "date": "2026-09-17",
@@ -43,7 +43,7 @@
     },
     {
       "id": "2098941338297458746-nango",
-      "title": "Nango — open-source API integration / OAuth platform",
+      "title": "Nango \u2014 open-source API integration / OAuth platform",
       "url": "https://x.com/shanyanggm/status/2098941338297458746",
       "github": "https://github.com/NangoHQ/nango",
       "date": "2026-09-18",
@@ -63,7 +63,7 @@
     },
     {
       "id": "2047953530464375209-lean",
-      "title": "QuantConnect Lean — open-source algo trading engine",
+      "title": "QuantConnect Lean \u2014 open-source algo trading engine",
       "url": "https://x.com/tom_doerr/status/2047953530464375209",
       "github": "https://github.com/QuantConnect/Lean",
       "date": "2026-09-24",
@@ -74,7 +74,7 @@
     },
     {
       "id": "2050544663132524614-vibe-trading",
-      "title": "Vibe-Trading (HKUDS) — personal NL→strategy→backtest trading agent",
+      "title": "Vibe-Trading (HKUDS) \u2014 personal NL\u2192strategy\u2192backtest trading agent",
       "url": "https://x.com/gusik4ever/status/2050544663132524614",
       "github": "https://github.com/HKUDS/Vibe-Trading",
       "date": "2026-09-25",
@@ -85,7 +85,7 @@
     },
     {
       "id": "2103190313624039620-jev",
-      "title": "Jev (TypeSafe AI) — System One decision model for agent harnesses",
+      "title": "Jev (TypeSafe AI) \u2014 System One decision model for agent harnesses",
       "url": "https://x.com/Av1dlive/status/2103190313624039620",
       "github": "https://github.com/codejunkie99/keel",
       "docs": "https://learnjev.com/tutorials/agent-harness",
@@ -108,7 +108,7 @@
     },
     {
       "id": "2098941338297458746",
-      "title": "Agentic Inbox (Cloudflare) — slice from viral OSS list",
+      "title": "Agentic Inbox (Cloudflare) \u2014 slice from viral OSS list",
       "url": "https://x.com/shanyanggm/status/2098941338297458746",
       "github": "https://github.com/cloudflare/agentic-inbox",
       "date": "2026-09-14",
@@ -118,7 +118,7 @@
     },
     {
       "id": "2048618137830969438",
-      "title": "ATLAS / atlas-gic — self-improving AI trading agents (autoresearch)",
+      "title": "ATLAS / atlas-gic \u2014 self-improving AI trading agents (autoresearch)",
       "url": "https://x.com/tom_doerr/status/2048618137830969438",
       "github": "https://github.com/chrisworsey55/atlas-gic",
       "date": "2026-09-18",
@@ -128,7 +128,7 @@
     },
     {
       "id": "2045469263255724233-kronos",
-      "title": "Kronos (shiyu-coder) — foundation model for financial candlesticks",
+      "title": "Kronos (shiyu-coder) \u2014 foundation model for financial candlesticks",
       "url": "https://x.com/gusik4ever/status/2045469263255724233",
       "github": "https://github.com/shiyu-coder/Kronos",
       "date": "2026-09-21",
@@ -139,7 +139,7 @@
     },
     {
       "id": "2047900034990240013-openbb",
-      "title": "OpenBB — open-source financial data platform / Bloomberg-style research terminal",
+      "title": "OpenBB \u2014 open-source financial data platform / Bloomberg-style research terminal",
       "url": "https://x.com/PrakashS720/status/2047900034990240013",
       "github": "https://github.com/OpenBB-finance/OpenBB",
       "date": "2026-09-23",
@@ -148,6 +148,18 @@
       "slug": "openbb-lite",
       "folder": "Trade",
       "stars": 73393
+    },
+    {
+      "id": "2118511772327915647-quant-dojo",
+      "title": "Quant Dojo (Socratic quant tutor, freqtrade-style backtester, Drex quick check)",
+      "url": "https://x.com/51bodila/status/2118511772327915647",
+      "github": "https://github.com/janestreet/agent_skills",
+      "date": "2026-11-11",
+      "source": "daily-x-tech-scout",
+      "slug": "quant-dojo",
+      "status": "moved",
+      "movedTo": "https://github.com/catikur/ta-lab/pull/106",
+      "note": "Moved into TA Lab. tech-demos PR #26 closed unmerged."
     }
   ]
 }
