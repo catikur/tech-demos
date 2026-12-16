@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>İstanbul Timelapse Ekibi · çok ajanlı film stüdyosu (mock)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">◐</div>
+        <div>
+          <h1>İstanbul Timelapse Ekibi</h1>
+          <p>Çok ajanlı film stüdyosu · deterministik simülasyon · <span class="mock-chip">MOCK — canlı model yok</span></p>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist">
+        <button class="tab active" data-tab="studio" role="tab">Stüdyo Panosu</button>
+        <button class="tab" data-tab="film" role="tab">Timelapse Filmi <span id="film-badge" class="badge">önizleme</span></button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="tab-studio" class="tab-panel active">
+        <form id="brief-form" class="brief">
+          <label>Konu <input id="topic" name="topic" value="İstanbul'un tarihi" autocomplete="off" /></label>
+          <label>Seed <input id="seed" name="seed" value="istanbul-1453" autocomplete="off" /></label>
+          <label>Ekip
+            <select id="preset" name="preset">
+              <option value="perplexity" selected>Perplexity ölçeği (1·1·8·36·32)</option>
+              <option value="standart">Standart (1·1·4·12·8)</option>
+              <option value="mini">Mini ekip (1·1·2·4·3)</option>
+            </select>
+          </label>
+          <button type="submit" class="primary" id="run-btn">Ekibi işe al ve başlat</button>
+          <div class="playback">
+            <button type="button" id="sim-play" class="ghost" title="Oynat / duraklat">❚❚</button>
+            <select id="sim-speed" title="Simülasyon hızı">
+              <option value="40">40 dk/sn</option>
+              <option value="90" selected>90 dk/sn</option>
+              <option value="200">200 dk/sn</option>
+              <option value="600">600 dk/sn</option>
+            </select>
+            <input id="sim-scrub" type="range" min="0" max="1000" value="0" title="Simülasyon zamanı" />
+          </div>
+        </form>
+        <div id="topic-note" class="note" hidden></div>
+
+        <div class="meters" id="meters"></div>
+
+        <div class="studio-grid">
+          <section class="card agents-card">
+            <header><h2>Ajan durum ızgarası</h2><div class="legend" id="agent-legend"></div></header>
+            <div id="agents"></div>
+          </section>
+          <section class="card dag-card">
+            <header><h2>Görev akışı (DAG)</h2><div class="legend" id="dag-legend"></div></header>
+            <div id="dag"></div>
+          </section>
+          <section class="card feed-card">
+            <header><h2>QA itirazları ve rework döngüleri</h2><span id="feed-count" class="muted"></span></header>
+            <ol id="feed"></ol>
+          </section>
+        </div>
+        <div id="done-banner" class="done-banner" hidden>
+          <div><strong>Film hazır.</strong> <span id="done-summary"></span></div>
+          <button class="primary" id="watch-btn">Timelapse'i izle →</button>
+        </div>
+      </section>
+
+      <section id="tab-film" class="tab-panel">
+        <div class="film">
+          <div id="stage" class="stage"></div>
+          <div class="hud">
+            <div class="year-block">
+              <div id="hud-year" class="hud-year">MÖ 700</div>
+              <div id="hud-city" class="hud-city">Byzantion</div>
+              <div id="hud-era" class="hud-era"></div>
+              <div id="hud-pop" class="hud-pop"></div>
+            </div>
+            <div id="hud-caption" class="hud-caption"></div>
+          </div>
+          <aside class="film-side">
+            <h3>Yapılar <span id="lm-count" class="muted"></span></h3>
+            <ol id="lm-list"></ol>
+            <p class="muted small" id="credits-note"></p>
+          </aside>
+          <div class="film-controls">
+            <button id="film-play" class="primary round" title="Oynat / duraklat">▶</button>
+            <div class="scrub-wrap">
+              <div id="era-strip" class="era-strip"></div>
+              <input id="film-scrub" type="range" min="0" max="10000" value="0" />
+            </div>
+            <select id="film-speed" title="Film hızı">
+              <option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+              <option value="4">4×</option>
+            </select>
+            <label class="toggle"><input type="checkbox" id="labels-all" /> Tüm etiketler</label>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      İlham: <a href="https://x.com/jeffgrimes9/status/2131447671881904308" target="_blank" rel="noreferrer">Jeff Grimes · Perplexity multiagent İstanbul timelapse</a>.
+      Bu demo özgün bir yorumdur; ajanlar, modeller, fiyatlar ve süreler simüle edilmiştir. Harita verisi elle hazırlanmış OSM tarzı yaklaşık bir örnektir.
+    </footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
