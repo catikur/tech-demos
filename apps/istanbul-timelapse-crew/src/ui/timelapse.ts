@@ -110,11 +110,12 @@ export class Timelapse {
     this.hemi = new THREE.HemisphereLight("#dfe8ff", "#3a3020", 0.9);
     this.scene.add(this.hemi);
     this.sun = new THREE.DirectionalLight("#ffffff", 2.2);
-    this.sun.position.set(-60, 90, 40);
+    this.sun.position.set(-120, 180, 80);
     this.sun.castShadow = true;
     this.sun.shadow.mapSize.set(2048, 2048);
     const sc = this.sun.shadow.camera;
-    sc.left = -90; sc.right = 90; sc.top = 90; sc.bottom = -90; sc.far = 300;
+    sc.left = -170; sc.right = 170; sc.top = 170; sc.bottom = -170; sc.near = 10; sc.far = 600;
+    this.sun.shadow.bias = -0.0005;
     this.scene.add(this.sun);
     this.scene.fog = new THREE.Fog("#a8c3dc", 120, 330);
 
