@@ -56,7 +56,7 @@ type OsmElement = {
   tags: Record<string, string>;
 };
 
-const elements = osm.elements as OsmElement[];
+const elements = osm.elements as unknown as OsmElement[];
 
 export const BBOX = osm.bbox;
 
