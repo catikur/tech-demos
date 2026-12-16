@@ -1,5 +1,32 @@
 {
-  "proposed": [],
+  "proposed": [
+    {
+      "id": "2125955661632864501-family-migration-story",
+      "title": "Family Migration Story (Aile Göç Hikâyesi)",
+      "url": "https://x.com/fkadev/status/2125955661632864501",
+      "date": "2026-11-27",
+      "source": "backfill",
+      "slug": "family-migration-story",
+      "pr": "https://github.com/catikur/tech-demos/pull/28",
+      "note": "built in PR #28"
+    },
+    {
+      "id": "2126621865607106943-novatrade",
+      "title": "NovaTrade (QuantDinger TR/BIST fork)",
+      "url": "https://x.com/MrRakun35/status/2126621865607106943",
+      "date": "2026-11-30",
+      "source": "backfill",
+      "slug": "novatrade"
+    },
+    {
+      "id": "2130336341057733072-liquid-glass-ui",
+      "title": "Liquid Glass UI (WebGL2 glass React components)",
+      "url": "https://x.com/AinreekAI/status/2130336341057733072",
+      "date": "2026-12-11",
+      "source": "backfill",
+      "slug": "liquid-glass-ui"
+    }
+  ],
   "skipped": [
     {
       "id": "2098941338297458746-hyperframes",
@@ -148,6 +175,16 @@
       "slug": "openbb-lite",
       "folder": "Trade",
       "stars": 73393
+    },
+    {
+      "id": "2131447671881904308-istanbul-timelapse-crew",
+      "title": "Istanbul Timelapse Crew (Perplexity multiagent)",
+      "url": "https://x.com/jeffgrimes9/status/2131447671881904308",
+      "date": "2026-12-15",
+      "pr": "https://github.com/catikur/tech-demos/pull/30",
+      "source": "owner-approved",
+      "slug": "istanbul-timelapse-crew",
+      "status": "building"
     }
   ]
 }
