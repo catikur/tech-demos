@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { yearForFraction } from "../src/ui/cityModel";
 import { createRng } from "../src/core/rng";
 import {
   builtUpIndex,
@@ -116,5 +117,19 @@ describe("rng", () => {
     const c = createRng("s");
     c.next();
     expect(c.fork("x").next()).toBe(createRng("s").fork("x").next());
+  });
+});
+
+describe("fabric growth table", () => {
+  test("yearForFraction is monotonic and fast", () => {
+    const start = performance.now();
+    let prev = -Infinity;
+    for (let i = 1; i <= 7000; i++) {
+      const y = yearForFraction(i / 7000);
+      expect(y).toBeGreaterThanOrEqual(prev);
+      prev = y;
+    }
+    expect(prev).toBeLessThanOrEqual(TIMELINE_END);
+    expect(performance.now() - start).toBeLessThan(500);
   });
 });

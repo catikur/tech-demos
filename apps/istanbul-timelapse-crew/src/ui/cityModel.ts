@@ -28,12 +28,26 @@ const GROWTH_SEEDS: GrowthSeed[] = [
 
 const LEVENT = project({ lat: 41.08, lon: 29.011 });
 
-/** Year at which the built-up index first reaches `fraction`. */
-function yearForFraction(fraction: number): number {
-  for (let y = TIMELINE_START; y <= TIMELINE_END; y += 2) {
-    if (builtUpIndex(y) >= fraction) return y;
+const YEAR_STEP = 2;
+let builtUpTable: Float64Array | null = null;
+
+/** Year at which the built-up index first reaches `fraction` (binary search over a cached table). */
+export function yearForFraction(fraction: number): number {
+  if (!builtUpTable) {
+    const n = Math.floor((TIMELINE_END - TIMELINE_START) / YEAR_STEP) + 1;
+    builtUpTable = new Float64Array(n);
+    for (let i = 0; i < n; i++) builtUpTable[i] = builtUpIndex(TIMELINE_START + i * YEAR_STEP);
   }
-  return TIMELINE_END;
+  const table = builtUpTable;
+  if (fraction > table[table.length - 1]) return TIMELINE_END;
+  let lo = 0;
+  let hi = table.length - 1;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (table[mid] >= fraction) hi = mid;
+    else lo = mid + 1;
+  }
+  return TIMELINE_START + lo * YEAR_STEP;
 }
 
 export function generateFabric(count: number, seed = "fabric"): FabricBuilding[] {

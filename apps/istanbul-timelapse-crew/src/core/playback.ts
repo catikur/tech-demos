@@ -10,7 +10,7 @@ export type AgentLive = {
 };
 
 export type FeedItem =
-  | { t: number; type: "objection"; agentId: string; objection: Objection; reworkTaskId?: string }
+  | { t: number; type: "objection"; taskId: string; agentId: string; objection: Objection; reworkTaskId?: string }
   | { t: number; type: "override"; agentId: string; note: string }
   | { t: number; type: "spawn"; taskId: string; count: number };
 
@@ -81,14 +81,14 @@ export function stateAt(result: SimResult, t: number): PlaybackState {
       case "objection":
         taskStatus[e.taskId] = "objected";
         objections++;
-        feed.push({ t: e.t, type: "objection", agentId: e.agentId, objection: e.objection });
+        feed.push({ t: e.t, type: "objection", taskId: e.taskId, agentId: e.agentId, objection: e.objection });
         break;
       case "rework": {
         reworks++;
         taskStatus[e.reworkTaskId] = "pending";
         taskStatus[e.reviewTaskId] = "pending";
         const last = feed[feed.length - 1];
-        if (last && last.type === "objection" && last.objection.targetTaskId === e.taskId) last.reworkTaskId = e.reworkTaskId;
+        if (last && last.type === "objection" && last.taskId === e.taskId) last.reworkTaskId = e.reworkTaskId;
         break;
       }
       case "spawn":

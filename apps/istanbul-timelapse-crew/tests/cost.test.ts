@@ -56,3 +56,14 @@ describe("cost model", () => {
     expect(formatDuration(80 * 60 + 5)).toBe("80 sa 05 dk");
   });
 });
+
+describe("playback feed", () => {
+  test("every QA objection that triggered a rework links to its rework task", () => {
+    const r = simulate(orchestrate());
+    const end = stateAt(r, r.totals.makespanMinutes);
+    const objections = end.feed.filter((f) => f.type === "objection");
+    const linked = objections.filter((f) => f.type === "objection" && f.reworkTaskId);
+    expect(linked.length).toBe(r.totals.reworks);
+    expect(linked.length).toBeGreaterThan(0);
+  });
+});
